@@ -1,0 +1,155 @@
+[
+  {
+    "text": "Zoho in Chennai (SaaS) raised 5000000 from Accel",
+    "source": {
+      "startup": "Zoho",
+      "sector": "SaaS",
+      "city": "Chennai",
+      "investor": "Accel",
+      "amount": 5000000
+    },
+    "meta": {
+      "startup": "Zoho",
+      "sector": "SaaS",
+      "city": "Chennai",
+      "investor": "Accel",
+      "amount": 5000000
+    }
+  },
+  {
+    "text": "Razorpay in Bangalore (Fintech / Payments) raised 9000000 from Sequoia",
+    "source": {
+      "startup": "Razorpay",
+      "sector": "Fintech / Payments",
+      "city": "Bangalore",
+      "investor": "Sequoia",
+      "amount": 9000000
+    },
+    "meta": {
+      "startup": "Razorpay",
+      "sector": "Fintech / Payments",
+      "city": "Bangalore",
+      "investor": "Sequoia",
+      "amount": 9000000
+    }
+  },
+  {
+    "text": "Zoho Corporation in None (SaaS / Enterprise Software) raised $45 Million from Tiger Global",
+    "source": {
+      "startup": "Zoho Corporation",
+      "sector": "SaaS / Enterprise Software",
+      "city": null,
+      "investor": "Tiger Global",
+      "amount": "$45 Million"
+    },
+    "meta": {
+      "startup": "Zoho Corporation",
+      "sector": "SaaS / Enterprise Software",
+      "city": null,
+      "investor": "Tiger Global",
+      "amount": "$45 Million"
+    }
+  },
+  {
+    "text": "Ather Energy in Bangalore (EV / Mobility) raised 12000000 from Tiger Global",
+    "source": {
+      "startup": "Ather Energy",
+      "sector": "EV / Mobility",
+      "city": "Bangalore",
+      "investor": "Tiger Global",
+      "amount": 12000000
+    },
+    "meta": {
+      "startup": "Ather Energy",
+      "sector": "EV / Mobility",
+      "city": "Bangalore",
+      "investor": "Tiger Global",
+      "amount": 12000000
+    }
+  },
+  {
+    "text": "Razorpay in Bangalore (Fintech / Payments) raised $100 Million from Sequoia Capital",
+    "source": {
+      "startup": "Razorpay",
+      "sector": "Fintech / Payments",
+      "city": "Bangalore",
+      "investor": "Sequoia Capital",
+      "amount": "$100 Million"
+    },
+    "meta": {
+      "startup": "Razorpay",
+      "sector": "Fintech / Payments",
+      "city": "Bangalore",
+      "investor": "Sequoia Capital",
+      "amount": "$100 Million"
+    }
+  },
+  {
+    "text": "Zoho Corporation in None (SaaS / Enterprise Software) raised $45 Million from Sequoia Capital",
+    "source": {
+      "startup": "Zoho Corporation",
+      "sector": "SaaS / Enterprise Software",
+      "city": null,
+      "investor": "Sequoia Capital",
+      "amount": "$45 Million"
+    },
+    "meta": {
+      "startup": "Zoho Corporation",
+      "sector": "SaaS / Enterprise Software",
+      "city": null,
+      "investor": "Sequoia Capital",
+      "amount": "$45 Million"
+    }
+  },
+  {
+    "text": "Ather Energy in Bangalore (EV / Mobility) raised $31 Million from Hero MotoCorp",
+    "source": {
+      "startup": "Ather Energy",
+      "sector": "EV / Mobility",
+      "city": "Bangalore",
+      "investor": "Hero MotoCorp",
+      "amount": "$31 Million"
+    },
+    "meta": {
+      "startup": "Ather Energy",
+      "sector": "EV / Mobility",
+      "city": "Bangalore",
+      "investor": "Hero MotoCorp",
+      "amount": "$31 Million"
+    }
+  },
+  {
+    "text": "Razorpay in Bangalore (Fintech / Payments) raised $100 Million from GIC",
+    "source": {
+      "startup": "Razorpay",
+      "sector": "Fintech / Payments",
+      "city": "Bangalore",
+      "investor": "GIC",
+      "amount": "$100 Million"
+    },
+    "meta": {
+      "startup": "Razorpay",
+      "sector": "Fintech / Payments",
+      "city": "Bangalore",
+      "investor": "GIC",
+      "amount": "$100 Million"
+    }
+  },
+  {
+    "text": "Razorpay in Bangalore (Fintech / Payments) raised $100 Million from Ribbit Capital",
+    "source": {
+      "startup": "Razorpay",
+      "sector": "Fintech / Payments",
+      "city": "Bangalore",
+      "investor": "Ribbit Capital",
+      "amount": "$100 Million"
+    },
+    "meta": {
+      "startup": "Razorpay",
+      "sector": "Fintech / Payments",
+      "city": "Bangalore",
+      "investor": "Ribbit Capital",
+      "amount": "$100 Million"
+    }
+  }
+]
